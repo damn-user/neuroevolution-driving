@@ -44,7 +44,13 @@ Two different training strategies were implemented. Here is how the models diffe
 
 ## 🛠️ Setup & Controls
 
-### 1. Install Dependencies
+### 1. Clone the Repository
+```bash
+git clone https://github.com/damn-user/neuroevolution-driving.git
+cd neuroevolution-driving
+```
+
+### 2. Install Dependencies
 Ensure you have Python 3.8+ installed, then run:
 ```bash
 pip install -r requirements.txt
