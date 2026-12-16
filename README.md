@@ -2,6 +2,12 @@
 
 A self-driving car simulation project trained from scratch using **Neuroevolution (Genetic Algorithm)** built with **PyTorch** and **Pygame**. The project includes population generation, weight mutation, automated selection of the fittest drivers, and an interactive race mode where a human player competes against the trained AI.
 
+
+
+https://github.com/user-attachments/assets/87cbd24e-0555-4f96-a793-f367d331299e
+
+
+
 ## 🧠 How It Works
 
 * **Agent Vision (Sensors):** Each car casts **8 radar rays** around itself (every 45 degrees) to measure the exact distance to the track boundaries.
